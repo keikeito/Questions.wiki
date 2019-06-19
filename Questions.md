@@ -1,4 +1,4 @@
-# Questions [based on](https://gist.github.com/gruis/6e88858a1130e57fdeef8a0325b003e5)
+based on [Questions](https://gist.github.com/gruis/6e88858a1130e57fdeef8a0325b003e5)
 
 # Mandatory Questions
 
