@@ -118,3 +118,18 @@ The view area is responsible for implementing the logic related to the output of
 
 Regression test is a test that verifies that when you modify the code, there are no problems or effects in the parts that previously worked properly.
 
+# Coding
+
+## Longest Word
+[code](https://github.com/keikeito/Questions/tree/master/longestWord)
+
+## First Reverse
+[code](https://github.com/keikeito/Questions/tree/master/firstReverse)
+
+## First Factorial
+[code](https://github.com/keikeito/Questions/tree/master/firstFactorial)
+
+## Correct Path
+[code](https://github.com/keikeito/Questions/tree/master/correctPath)
+
+
