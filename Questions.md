@@ -67,7 +67,7 @@ The most important thing is whether the code is easy to test and highly readable
 
 Getting new knowledge, thinking of others, values, and new experiences
 
-## 4. In what way would you be a great addition to the team? In other words, tell us anything about yourself that you'd like us to know.
+## 5. In what way would you be a great addition to the team? In other words, tell us anything about yourself that you'd like us to know.
 
 ビジネスの関心ごとを正しく理解し、発展性、柔軟性の優れた疎結合のシステムを開発することができます。
 DDDの開発経験を持っていること。
