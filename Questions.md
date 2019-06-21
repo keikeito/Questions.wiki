@@ -123,15 +123,55 @@ Regression test is a test that verifies that when you modify the code, there are
 # Coding
 
 ## Longest Word
-[code](https://github.com/keikeito/Questions/tree/master/longestWord)
+### [You can see my code](https://github.com/keikeito/Questions/tree/master/longestWord)
+#### Challenge
+Have the function `LongestWord(sen)` take the `sen` parameter being passed and return the largest word in the string. If there are two or more words that are the same length, return the first word from the string with that length. Ignore punctuation and assume sen will not be empty. 
+
+#### Sample Test Cases
+Input:`"fun&!! time"`
+Output:`"time"`
+
+Input:`"I love dogs"`
+Output:`"love"`  
 
 ## First Reverse
-[code](https://github.com/keikeito/Questions/tree/master/firstReverse)
+### [You can see my code](https://github.com/keikeito/Questions/tree/master/firstReverse)
+
+#### Challenge
+Have the function `FirstReverse(str)` take the str parameter being passed and return the string in reversed order. For example: if the input string is `"Hello World and Coders"` then your program should return the string `sredoC dna dlroW olleH`. Please avoid standard library functions like `String.reverse`.
+
+#### Sample Test Cases
+Input:`"coderbyte"`
+Output:`"etybredoc"`
+
+Input:`"I Love Code"`
+Output:`"edoC evoL I"`  
 
 ## First Factorial
-[code](https://github.com/keikeito/Questions/tree/master/firstFactorial)
+### [You can see my code](https://github.com/keikeito/Questions/tree/master/firstFactorial)
+#### Challenge
+Have the function `FirstFactorial(num)` take the `num` parameter being passed and return the factorial of it. For example: if `num = 4`, then your program should return (4 * 3 * 2 * 1) = `24`. For the test cases, the range will be between 1 and 18 and the input will always be an integer. 
+
+#### Sample Test Cases
+Input:`4`
+Output:`24`
+
+Input:`8`
+Output:`40320`  
 
 ## Correct Path
-[code](https://github.com/keikeito/Questions/tree/master/correctPath)
+### [You can see my code](https://github.com/keikeito/Questions/tree/master/correctPath)
+#### Challenge
+Have the function `CorrectPath(str)` read the str parameter being passed, which will represent the movements made in a 5x5 grid of cells starting from the top left position. The characters in the input string will be entirely composed of: `r, l, u, d, ?`. Each of the characters stand for the direction to take within the grid, for example: `r = right`, `l = left`, `u = up`, `d = down`. Your goal is to determine what characters the question marks should be in order for a path to be created to go from the top left of the grid all the way to the bottom right without touching previously travelled on cells in the grid. 
+
+For example: if `str` is `"r?d?drdd"` then your program should output the final correct string that will allow a path to be formed from the top left of a 5x5 grid to the bottom right. For this input, your program should therefore return the string `rrdrdrdd`. There will only ever be one correct path and there will always be at least one question mark within the input string. 
+
+#### Sample Test Cases
+Input:`"???rrurdr?"`
+Output:`"dddrrurdrd"`
+
+Input:`"drdr??rrddd?"`
+Output:`"drdruurrdddd"`  
+
 
 
