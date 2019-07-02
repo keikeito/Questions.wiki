@@ -88,7 +88,7 @@ Because I have touched various languages centering on the previous Java and Ruby
 ## 1. What is the difference between a queue and a stack?
 データ構造に違いがある。
 queueは、最初に入れたデータを最初に取り出すデータ構造FIFO（First In First Out、先入れ先出し）
-stackは、タックは最後に入れたデータを最初に取り出すデータ構造LIFO（Last In First Out、後入れ先出し）
+stackは最後に入れたデータを最初に取り出すデータ構造LIFO（Last In First Out、後入れ先出し）
 
 
 ***
